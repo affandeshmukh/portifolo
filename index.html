@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affan Desmukh</title>
+    <meta name="description" content="Affan Desmukh – Founder of Everlasting IT Development. Modern software solutions including billing systems, medical systems, and e-commerce platforms.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{box-sizing:border-box}
+        body{margin:0;font-family:'Poppins',sans-serif;background:#0f172a;color:#e5e7eb;line-height:1.6}
+        a{text-decoration:none;color:#38bdf8}
+        header{background:linear-gradient(135deg,#2563eb,#0ea5e9);padding:90px 20px;text-align:center;position:relative}
+        .logo{position:absolute;top:20px;left:20px;display:flex;align-items:center;gap:10px}
+        .logo img{height:50px;width:auto;border-radius:6px}
+        .logo span{font-weight:600;color:#e0f2fe;font-size:16px}
+        header h1{font-size:42px;margin:0;font-weight:700}
+        header p{font-size:18px;margin-top:12px;color:#e0f2fe}
+        section{max-width:1200px;margin:auto;padding:80px 20px}
+        h2{font-size:32px;margin-bottom:30px;color:#38bdf8}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+        .card{background:#020617;border-radius:14px;padding:25px;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .3s,box-shadow .3s}
+        .card:hover{transform:translateY(-6px);box-shadow:0 15px 40px rgba(56,189,248,.35)}
+        .tag{display:inline-block;margin-bottom:10px;padding:6px 12px;font-size:12px;border-radius:20px;background:#0ea5e9;color:#020617;font-weight:600}
+        footer{background:#020617;text-align:center;padding:25px;color:#94a3b8}
+        .projects a{display:inline-block;margin-top:10px;font-size:14px}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <!-- Replace logo.png with your company logo file 
+        <img src="logo.png" alt="Everlasting IT Development Logo">-->
+        
+    </div>
+    <h1>Affan Desmukh</h1>
+    <p>Founder & Software Developer</p>
+    <p>Modern, secure, and scalable business software solutions</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am <strong>Affan Desmukh</strong>, a passionate software developer focused on building practical, scalable, and secure web applications. I have hands-on experience developing real-world systems such as billing and invoicing software, medical and digital prescription platforms, product and inventory management systems, and full-featured e-commerce solutions.</p>
+    <p>I work primarily with <strong>PHP, MySQL, and JavaScript</strong>, and I actively use <strong>AJAX</strong> to create fast, responsive user experiences. My goal is to deliver clean, maintainable code and systems that genuinely help businesses operate more efficiently.</p>
+</section>
+
+
+
+<section class="projects">
+    <h2>My Projects</h2>
+    <div id="projects" class="grid"></div>
+</section>
+
+<script>
+// Load projects dynamically using AJAX
+const projects = [
+    {
+        title: 'Billing System',
+        desc: 'A complete billing and invoicing system for managing sales and payments.',
+        tech: 'PHP, MySQL, JavaScript (AJAX)',
+        link: 'http://billing-systems.ct.ws'
+    },
+    {
+        title: 'Digital Prescription System',
+        desc: 'An online platform for creating and managing medical prescriptions.',
+        tech: 'PHP, MySQL, JavaScript (AJAX)',
+        link: 'http://digital-prescription.ct.ws'
+    },
+    {
+        title: 'Medical Management System',
+        desc: 'A centralized system for patient records and appointments.',
+        tech: 'PHP, MySQL, JavaScript (AJAX)',
+        link: 'http://medical-system.ct.ws'
+    },
+    {
+        title: 'Product Management System',
+        desc: 'Inventory and product management solution for businesses.',
+        tech: 'PHP, MySQL, JavaScript (AJAX)',
+        link: 'http://product-management-system.ct.ws'
+    },
+    {
+        title: 'BuyUnique – E-Commerce',
+        desc: 'A full-featured e-commerce platform with cart and order management.',
+        tech: 'PHP, MySQL, JavaScript (AJAX)',
+        link: 'https://buyunique.ct.ws'
+    }
+];
+
+const container = document.getElementById('projects');
+
+projects.forEach(p => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = `
+        <span class="tag">Live Project</span>
+        <h3>${p.title}</h3>
+        <p>${p.desc}</p>
+        <p><strong>Tech:</strong> ${p.tech}</p>
+        <a href="${p.link}" target="_blank">${p.link.replace('https://','').replace('http://','')}</a>
+    `;
+    container.appendChild(card);
+});
+</script>
+
+<section>
+    <h2>Contact</h2>
+    <p><strong>Affan Desmukh</strong></p>
+    <p>Custom Software • Business Systems • E-Commerce Solutions</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/affan-deshmukh/" target="_blank">linkedin.com/in/affan-deshmukh</a></p>
+</section>
+
+<footer>
+    <p>© 2025 Affan Desmukh. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
